@@ -284,7 +284,7 @@ For issues or questions:
 
 ## License
 
-This project is part of the Google Solution Challenge 2024.
+This project is part of the Google Solution Challenge 2026.
 
 ---
 

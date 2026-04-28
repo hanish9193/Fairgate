@@ -2,8 +2,8 @@
 
 ## Project Status: ✅ COMPLETE
 
-**Build Date**: 2024  
-**Platform**: Google Solution Challenge 2024  
+**Build Date**: 2026  
+**Platform**: Google Solution Challenge 2026  
 **Challenge**: SDG 10 - Reduced Inequalities
 
 ---

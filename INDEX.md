@@ -409,7 +409,7 @@ Estimated Implementation Time: 1 hour (setup + deploy)
 ## License & Attribution
 
 **FairGate** - Counterfactual Fairness Platform
-- Google Solution Challenge 2024 Submission
+- Google Solution Challenge 2026 Submission
 - SDG 10: Reduced Inequalities
 - Open Source (MIT License)
 - Built with Next.js, React, Python, FastAPI
@@ -419,7 +419,7 @@ Estimated Implementation Time: 1 hour (setup + deploy)
 ## Version Information
 
 - **Current Version**: 1.0.0
-- **Last Updated**: 2024
+- **Last Updated**: 2026
 - **Status**: Production Ready
 - **Stability**: Stable
 - **Breaking Changes**: None

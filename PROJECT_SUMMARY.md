@@ -1,6 +1,6 @@
 # FairGate - Project Summary
 
-## Google Solution Challenge 2024 Submission
+## Google Solution Challenge 2026 Submission
 
 **Project Name**: FairGate - Counterfactual Fairness Platform  
 **Challenge**: Build solutions that help solve global problems aligned with the UN Sustainable Development Goals  
@@ -439,7 +439,7 @@ python -m uvicorn main:app --reload
 
 ## Team & Attribution
 
-**Developed for**: Google Solution Challenge 2024
+**Developed for**: Google Solution Challenge 2026
 **Challenge Area**: SDG 10 - Reduced Inequalities
 **Submission Type**: Full-stack application
 **Open Source**: MIT License (ready to release)
